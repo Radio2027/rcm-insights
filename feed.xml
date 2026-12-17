@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>RCM INSIGHTS</title>
+    <link>https://radio2027.github.io/rcm-insights/</link>
+    <description>L'information essentielle. Sans le bruit.</description>
+    <language>fr-ch</language>
+    <item>
+      <title>Bienvenue sur RCM INSIGHTS</title>
+      <description>Votre nouvel espace consacré à la technologie, à l'intelligence artificielle et à l'innovation.</description>
+      <link>https://radio2027.github.io/rcm-insights/</link>
+      <guid isPermaLink="false">rcm-bienvenue-001</guid>
+    </item>
+  </channel>
+</rss>
